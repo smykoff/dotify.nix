@@ -1,0 +1,11 @@
+{
+  "version": "2.4.1",
+  "x86_64-linux": {
+    "url": "https://dotify.fun/Dotify.AppImage",
+    "hash": "sha256-xJE/Gmxzt5RDl4IxlzvkiglEDiDjWsUj01MEkGdf4ng="
+  },
+  "aarch64-darwin": {
+    "url": "https://dotify.fun/Dotify-arm64.dmg",
+    "hash": "sha256-wkoq2zYVvC51D5N3f3kTPfddTdni/Y2OC91XoDvXAHA="
+  }
+}
